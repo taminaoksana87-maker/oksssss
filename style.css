@@ -1,0 +1,199 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0F0804;
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+/* Центрирование контента */
+.center {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ШАПКА (HERO) */
+.hero {
+    background-image: url('images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-overlay {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(15, 8, 4, 0.95) 100%);
+    padding: 30px 0 120px;
+}
+
+/* Шапка сайта */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-bottom: 100px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav a:hover {
+    opacity: 0.7;
+}
+
+/* Контент в hero */
+.hero-content {
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #cccccc;
+}
+
+.catalog-link {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border: 2px solid #ffffff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    transition: all 0.3s;
+}
+
+.catalog-link:hover {
+    background-color: #ffffff;
+    color: #0F0804;
+}
+
+/* КАТАЛОГ ТОВАРОВ */
+.products {
+    padding: 80px 20px;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+/* Сетка товаров */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Карточка товара */
+.product-card {
+    background-color: #1E1E1E;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.product-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 20px 20px 10px;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #b0b0b0;
+    margin: 0 20px 15px;
+    line-height: 1.6;
+}
+
+.price {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 20px 20px;
+    color: #ffffff;
+}
+
+/* ПОДВАЛ */
+.footer {
+    background-color: #0a0502;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #2c2c2c;
+}
+
+.footer p {
+    font-size: 14px;
+    color: #888888;
+}
+
+/* Адаптивность для планшетов */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 42px;
+    }
+    
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Адаптивность для телефонов */
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav a {
+        margin: 0 15px;
+    }
+    
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
